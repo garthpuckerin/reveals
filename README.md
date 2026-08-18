@@ -19,6 +19,6 @@ for each system lands here the day it ships.
 Each Thursday this table gains a link: what the system is, why it exists,
 sanitized architecture, stack, honest status, and the live demo.
 
-**Why doc-only?** Source is private while I evaluate commercialization.
+**Why doc-only?** Source is private; commercial versions are in progress.
 Demos are public, architecture is public, code tours available on request —
 [LinkedIn](https://linkedin.com/in/garthpuckerin) · garth.puckerin@me.com
